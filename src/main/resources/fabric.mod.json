@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "x4stro_essentials",
+  "version": "${version}",
+  "name": "4xstro Essentials",
+  "description": "Menü mit Wetter-Designs, Drop-Schutz, InvSee-Taste und HUD für SMPs.",
+  "authors": ["4xstro"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["de.x4stro.essentials.X4stroClient"]
+  },
+  "mixins": [
+    { "config": "x4stro_essentials.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
